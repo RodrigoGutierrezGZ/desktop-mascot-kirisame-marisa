@@ -1,0 +1,24 @@
+# Instrucciones para guardar los sprites
+
+Por favor, guarda las imágenes que me enviaste con estos nombres exactos en la carpeta:
+C:\Users\rodri\OneDrive\Documentos\project A\desktop-pet\assets\
+
+Nombres de archivos (en orden):
+1. walk_01.png  (image-removebg-preview)
+2. walk_02.png  (image-removebg-preview (1))
+3. walk_03.png  (image-removebg-preview (2))
+4. walk_04.png  (image-removebg-preview (3))
+5. walk_05.png  (image-removebg-preview (4))
+6. walk_06.png  (image-removebg-preview (5))
+7. walk_07.png  (image-removebg-preview (6))
+8. walk_08.png  (image-removebg-preview (7))
+9. walk_09.png  (image-removebg-preview (8))
+10. walk_10.png (image-removebg-preview (9))
+11. walk_11.png (image-removebg-preview (10))
+12. walk_12.png (image-removebg-preview (11))
+13. walk_13.png (image-removebg-preview (12))
+14. walk_14.png (image-removebg-preview (13))
+15. walk_15.png (image-removebg-preview (14))
+
+Una vez guardados todos los archivos, ejecuta:
+python setup_manual_sprites.py

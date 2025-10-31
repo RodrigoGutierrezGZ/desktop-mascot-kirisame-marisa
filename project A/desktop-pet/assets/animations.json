@@ -1,0 +1,37 @@
+{
+  "animations": {
+    "walk": {
+      "frames": [
+        "walk_01.png",
+        "walk_02.png",
+        "walk_03.png",
+        "walk_04.png",
+        "walk_05.png",
+        "walk_06.png",
+        "walk_07.png",
+        "walk_08.png",
+        "walk_09.png",
+        "walk_10.png",
+        "walk_11.png",
+        "walk_12.png",
+        "walk_13.png",
+        "walk_14.png",
+        "walk_15.png"
+      ],
+      "fps": 12,
+      "loop": true
+    },
+    "idle": {
+      "frames": [
+        "walk_01.png"
+      ],
+      "fps": 1,
+      "loop": true
+    }
+  },
+  "sprite_info": {
+    "total_frames": 15,
+    "animation_type": "witch_flying",
+    "description": "Brujita volando con escoba - 15 frames de animación"
+  }
+}
