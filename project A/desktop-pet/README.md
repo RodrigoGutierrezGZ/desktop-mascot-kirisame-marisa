@@ -40,8 +40,6 @@ Puedes personalizar tu mascota:
 - Agregar más animaciones y comportamientos
 
 ## Próximas mejoras
-
-- [ ] Sprites personalizados en lugar de emojis
 - [ ] Más animaciones (saltar, dormir, jugar)
 - [ ] Sonidos
 - [ ] Múltiples mascotas
@@ -51,4 +49,5 @@ Puedes personalizar tu mascota:
 ## Problemas conocidos
 
 - En algunos sistemas, la transparencia podría no funcionar perfectamente
+
 - El personaje podría no ser visible en ciertos temas de Windows
